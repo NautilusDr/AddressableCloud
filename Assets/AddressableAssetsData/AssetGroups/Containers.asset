@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: Containers
+  m_EditorClassIdentifier: 
+  m_GroupName: Containers
+  m_GUID: 6586a8d7b4491c442a2867403693fd62
+  m_SerializeEntries:
+  - m_GUID: 17dc147c09bf66341862008e3b9f625c
+    m_Address: Assets/Prefabs/Containters.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: 9cc172c5136d69c47b92240a325f0122, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: e3f80ab0011593040889830e48bb8a04, type: 2}
+    - {fileID: 11400000, guid: 731e0e7bdc0465a43b393164bc328388, type: 2}

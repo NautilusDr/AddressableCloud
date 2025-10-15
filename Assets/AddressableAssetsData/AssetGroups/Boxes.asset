@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: Boxes
+  m_EditorClassIdentifier: 
+  m_GroupName: Boxes
+  m_GUID: f6dd974731717c9449a441f48204e6ce
+  m_SerializeEntries:
+  - m_GUID: 3c998ad3487f0384f95fcda776a78710
+    m_Address: Assets/Prefabs/WoodenBoxes.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7c25ea79a848351448ba6a61f688b7ed
+    m_Address: Assets/Prefabs/MetalBoxes.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: 9cc172c5136d69c47b92240a325f0122, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: 266884da1030a5c4e80b87939ce56899, type: 2}
+    - {fileID: 11400000, guid: f1c9903c20ad6d74d98b682bea0e059b, type: 2}
